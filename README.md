@@ -28,11 +28,11 @@ Com ampla experiência em **suporte técnico N1, Help Desk e administração de 
 ### 📈 Estatísticas do GitHub
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=MartorelliFM&show_icons=true&theme=tokyonight&count_private=true"/>
-  <img height="165em" src="https://streak-stats.demolab.com?user=MartorelliFM&theme=tokyonight"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=MartorelliFM&show_icons=true&theme=tokyonight&count_private=true&locale=pt-br"/>
+  <img height="165em" src="https://streak-stats.demolab.com?user=MartorelliFM&theme=tokyonight&locale=pt_BR"/>
 </p>
 
----
+<br/>
 
 <p align="center">
   <img src="https://ghchart.rshah.org/38bdf8/MartorelliFM" alt="Trilha de Contribuições do GitHub" />
