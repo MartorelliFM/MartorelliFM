@@ -35,9 +35,8 @@ Com ampla experiência em **suporte técnico N1, Help Desk e administração de 
 ---
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MartorelliFM&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de Atividade do GitHub" />
+  <img src="https://ghchart.rshah.org/38bdf8/MartorelliFM" alt="Trilha de Contribuições do GitHub" />
 </p>
-
 ---
 
 ### 📫 Onde me encontrar
