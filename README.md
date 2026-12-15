@@ -1,15 +1,15 @@
-# Olá, eu sou o Martorelli Fernandes Magalhães 👋
+# Olá, eu sou o Martorelli 👋
 
 **Analista de TI | Business Intelligence & Data Analytics | Estudante de Defesa Cibernética**
 
-Com mais de **10 anos de experiência em Tecnologia da Informação** (infraestrutura corporativa, redes, servidores, suporte técnico N1 e automação de processos), atuo na estruturação de ambientes confiáveis e na análise de dados para apoiar a tomada de decisão.
+Com ampla experiência em **suporte técnico N1, Help Desk e administração de redes e servidores Windows**, atuo na sustentação de ambientes corporativos confiáveis e na transformação de dados em indicadores estratégicos para apoiar a tomada de decisão.
 
 ---
 
 ### 🎯 Foco Atual & Competências
 - 📊 **Business Intelligence & Analytics:** Modelagem de dados, ETL (Power Query), medidas DAX, indicadores de performance (KPIs) e storytelling visual no **Power BI** e **Google Looker Studio**.
 - 🗄️ **Banco de Dados:** Consultas, modelagem relacional e estruturação de dados com **SQL** e **SQL Server**.
-- 🖥️ **Infraestrutura & Servidores:** Administração de ambientes **Windows Server**, Active Directory, redes corporativas, governança e suporte técnico.
+- 🖥️ **Infraestrutura & Suporte:** Atendimento Help Desk / N1 e administração de ambientes **Windows Server**, Active Directory, redes corporativas e governança de TI.
 - 🛡️ **Segurança da Informação:** Graduando em **Defesa Cibernética**, aplicando boas práticas de rastreabilidade, proteção e integridade de dados.
 
 ---
