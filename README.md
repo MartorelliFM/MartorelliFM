@@ -2,7 +2,7 @@
 
 **Analista de TI | Business Intelligence & Data Analytics | Estudante de Defesa Cibernética**
 
-Com ampla experiência em **suporte técnico N1, Help Desk e administração de redes e servidores Windows**, atuo na sustentação de ambientes corporativos confiáveis e na transformação de dados em indicadores estratégicos para apoiar a tomada de decisão.
+Analista de suporte técnico N1, administração de redes e servidores Windows, atuo na sustentação de ambientes corporativos e na transformação de dados em indicadores estratégicos para apoiar a tomada de decisão.
 
 ---
 
