@@ -1,44 +1,52 @@
-# Olá, eu sou o Martorelli 👋
-
-**Analista de TI | Business Intelligence & Data Analytics | Estudante de Defesa Cibernética**
-
-Analista de suporte técnico N1, administração de redes e servidores Windows, atuo na sustentação de ambientes corporativos e na transformação de dados em indicadores estratégicos para apoiar a tomada de decisão.
-
----
-
-### 🎯 Foco Atual & Competências
-- 📊 **Business Intelligence & Analytics:** Modelagem de dados, ETL (Power Query), medidas DAX, indicadores de performance (KPIs) e storytelling visual no **Power BI** e **Google Looker Studio**.
-- 🗄️ **Banco de Dados:** Consultas, modelagem relacional e estruturação de dados com **SQL** e **SQL Server**.
-- 🖥️ **Infraestrutura & Suporte:** Atendimento Help Desk / N1 e administração de ambientes **Windows Server**, Active Directory, redes corporativas e governança de TI.
-- 🛡️ **Segurança da Informação:** Graduando em **Defesa Cibernética**, aplicando boas práticas de rastreabilidade, proteção e integridade de dados.
-
----
-
-### 🛠️ Stack Tecnológica
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 📈 Estatísticas do GitHub
-
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=MartorelliFM&show_icons=true&theme=tokyonight&count_private=true&locale=pt-br"/>
-  <img height="165em" src="https://streak-stats.demolab.com?user=MartorelliFM&theme=tokyonight&locale=pt_BR"/>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/38bdf8/MartorelliFM" alt="Trilha de Contribuições do GitHub" />
-</p>
----
-
-### 📫 Onde me encontrar
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martorellifm/)
+📊 Análise de Vendas Globais
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power%20Query-M-217346)
+![DAX](https://img.shields.io/badge/DAX-medidas-14324A)
+Problema de negócio
+A empresa vende em vários países e precisa acompanhar o desempenho das vendas, os descontos concedidos e o valor das compras para apoiar decisões comerciais.
+Dashboard
+![Visão Geral do dashboard](assets/screenshots/visao_geral.png)
+Principais indicadores
+Indicador	Resultado
+Faturamento	12,64 milhões
+Pedidos	25.035
+Valor médio por pedido	504,99
+Desconto médio por item	14,29%
+Perguntas e respostas
+Pergunta	Resposta
+Qual é o faturamento total?	12,64 milhões
+Como os pedidos se distribuem entre as categorias?	Suprimentos aparece em mais pedidos (cerca de 19 mil), seguida por Tecnologia e Móveis (cerca de 8 mil cada)
+Qual é o volume de pedidos por país e prioridade?	Os Estados Unidos lideram, com cerca de 5 mil pedidos, a maioria de prioridade média
+Quais subcategorias têm os maiores descontos?	Tables (29,07%), Binders (17,92%) e Machines (16,96%)
+Onde o valor médio por pedido é mais alto?	O mapa destaca os 10 primeiros países, considerando apenas os que têm ao menos 30 pedidos
+Recomendação
+O desconto médio de Tables (29,07%) é cerca do dobro da média geral (14,29%). Vale revisar a política de desconto dessa subcategoria, após avaliar o efeito sobre o lucro e o volume vendido.
+Solução técnica
+Power Query: importação da base, tipagem no padrão pt-BR e parâmetro `PastaDados` para o caminho dos arquivos.
+Modelagem: tabela de vendas relacionada a uma tabela calendário.
+DAX: medidas de faturamento, pedidos, desconto, valor médio e margem.
+Versionamento: formato Power BI Project (`.pbip`).
+Estrutura do repositório
+```
+├── assets/
+│   ├── backgrounds/    # fundo do dashboard
+│   └── screenshots/    # capturas de tela
+├── data/               # base local (não versionada)
+├── reports/            # projeto do Power BI (.pbip)
+└── scripts/
+    ├── dax/            # medidas e calendário
+    └── m/              # código do Power Query
+```
+Como executar
+A base pertence a um curso e não está incluída. Para atualizar os dados, é preciso ter o arquivo `dataset.csv`.
+Clone o repositório.
+Coloque o `dataset.csv` na pasta `data/`.
+Abra `reports/analise_vendas.pbip` no Power BI Desktop.
+Em Gerenciar Parâmetros, ajuste `PastaDados` para a sua pasta `data\` (com a barra no final).
+Clique em Atualizar.
+Próximos passos
+Analisar a relação entre desconto, volume e lucro.
+Comparar os resultados com o ano anterior.
+Créditos
+Projeto desenvolvido a partir de um exercício do curso Microsoft Power BI Para Business Intelligence e Data Science, da Data Science Academy.
+Além do proposto, o projeto inclui versionamento em `.pbip`, parâmetro para o caminho dos dados, mínimo de 30 pedidos no ranking de países e uma recomendação sobre descontos.
